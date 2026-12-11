@@ -21,3 +21,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Belgium (Vlaams Region) (Connection Not Secure)](http://indicatoren.verkeerscentrum.be/vc.indicators.web.gui/indicator/index): Interactive map is featured.
    * [Belgium (Vlaams Region) 2](https://www.verkeerscentrum.be/sites/default/files/2023-05/Jaarrapport%20Verkeersindicatoren%202022.pdf): Traffic indicators in .pdf.
  * [Türkiye](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikveUlasimBilgileri.aspx): AADT information in .pdf. Annual intervals.
+ * [United Kingdom](https://roadtraffic.dft.gov.uk/downloads): AADT information in .csv. An interactive map is available that displays the traffic profile of each count location. Annual intervals.
