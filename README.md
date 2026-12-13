@@ -22,3 +22,7 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
    * [Belgium (Vlaams Region) 2](https://www.verkeerscentrum.be/sites/default/files/2023-05/Jaarrapport%20Verkeersindicatoren%202022.pdf): Traffic indicators in .pdf.
  * [Türkiye](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikveUlasimBilgileri.aspx): AADT information in .pdf. Annual intervals.
  * [United Kingdom](https://roadtraffic.dft.gov.uk/downloads): AADT information in .csv. An interactive map is available that displays the traffic profile of each count location. Annual intervals.
+ * Germany [https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html]: Interactive map is featured. Annual intervals.
+ * Ireland [https://data.gov.ie/en_GB/dataset/traffic-counter-locations]: The “Traffic Counter Locations” page is accessible, however, traffic data is currently unavailable.
+ * Sweden [https://bransch.trafikverket.se/tjanster/trafiktjanster/Vagtrafik--och-hastighetsdata/fordonsfloden-och-hastigheter/]: Interactive map is featured. Mixed years. No fixed interval.
+ * Norway [https://trafikkdata.atlas.vegvesen.no/]: Interactive map is featured. Annual intervals.
