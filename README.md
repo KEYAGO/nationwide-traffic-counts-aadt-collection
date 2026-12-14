@@ -28,4 +28,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Norway](https://trafikkdata.atlas.vegvesen.no/): Interactive map is featured. Annual intervals.
  * [Denmark](https://www.vejdirektoratet.dk/viden-og-data/trafik-og-mobilitet/trafikkens-udvikling-i-tal/trafiktaellinger): Interactive map is featured. Annual intervals.
  * [Hungary](https://internet.kozut.hu/kozerdeku-adatok/orszagos-kozuti-adatbank/forgalomszamlalas/): AADT information in .pdf. Annual intervals. No map-based data were found except for 2025. Registration is likely required.
- * [Slovenia](https://www.ssc.sk/sk/cinnosti/rozvoj-cestnej-siete/dopravne-inzinierstvo.ssc): AADT information in different data types and structures. .shp is featured. 5-year interval.
+ * [Slovakya](https://www.ssc.sk/sk/cinnosti/rozvoj-cestnej-siete/dopravne-inzinierstvo.ssc): AADT information in different data types and structures. .shp is featured. 5-year interval.
