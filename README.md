@@ -24,7 +24,7 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Italy](https://www.stradeanas.it/it/le-strade/osservatorio-del-traffico/dati-traffico-medio-giornaliero-annuale): AADT information on ANAS Network. PDFs with AADT and Counting Station List. Annual intervals. (Broken. Will be fixed.)
  * [Crotia](https://hrvatske-ceste.hr/hr/stranice/promet-i-sigurnost/dokumenti/14-brojenje-prometa): AADT information in different data types and structures. Annual intervals.
  * [Bosnia and Herzegovina](https://jpcfbih.ba/en/activities/traffic-counting/22): Interactive map is featured.
- * [Belgium (Vlaams Region) (Connection Not Secure)](http://indicatoren.verkeerscentrum.be/vc.indicators.web.gui/indicator/index): Interactive map is featured.
+ * [Belgium (Vlaams Region)](http://indicatoren.verkeerscentrum.be/vc.indicators.web.gui/indicator/index): Interactive map is featured.
    * [Belgium (Vlaams Region) 2](https://www.verkeerscentrum.be/sites/default/files/2023-05/Jaarrapport%20Verkeersindicatoren%202022.pdf): Traffic indicators in .pdf.
  * [Türkiye](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikveUlasimBilgileri.aspx): AADT information in .pdf. Annual intervals.
  * [United Kingdom](https://roadtraffic.dft.gov.uk/downloads): AADT information in .csv. An interactive map is available that displays the traffic profile of each count location. Annual intervals.
