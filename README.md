@@ -1,6 +1,8 @@
 # Nationwide Traffic Counts AADT Collection
 URL collection of annual average daily traffic (AADT) volumes on national roads of countries. Examples for more specific scales: https://github.com/graphhopper/open-traffic-collection
 
+[🌍 Explore the Interactive AADT World Map](https://keyago.github.io/nationwide-traffic-counts-aadt-collection/)
+
 ## United States of America
 
 [United States of America](https://data.transportation.gov/stories/s/3uu4-47sa): Annual traffic data for all US states. Recent years are available via REST services and an interactive ArcGIS map.
