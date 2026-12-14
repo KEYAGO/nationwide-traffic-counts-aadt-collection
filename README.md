@@ -1,5 +1,5 @@
 # Nationwide Traffic Counts AADT Collection
-URL collection of annual average daily traffic (AADT) volumes on national roads of countries. Examples for more specific scales: https://github.com/graphhopper/open-traffic-collection
+URL collection of annual average daily traffic (AADT) volumes on national roads of countries. Examples for traffic data portals: https://github.com/graphhopper/open-traffic-collection
 
 [🌍 Explore the Interactive AADT World Map](https://keyago.github.io/nationwide-traffic-counts-aadt-collection/)
 
@@ -21,7 +21,7 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Serbia](https://www.putevi-srbije.rs/index.php/en/traffic-counting): AADT information in .pdf. Annual intervals.
  * [Switzerland](https://map.geo.admin.ch/#/map?lang=en&center=2632270.81,1194319.42&z=0.442&topic=ech&layers=ch.astra.strassenverkehrszaehlung-uebergeordnet;ch.are.belastung-personenverkehr-strasse_zukunft&bgLayer=ch.swisstopo.swissimage&featureInfo=default): Interactive map is featured.
  * [Slovenia](https://podatki.gov.si/dataset/pldp-karte-prometnih-obremenitev): AADT information in different data types and structures. Annual intervals.
- * [Italy](https://www.stradeanas.it/it/le-strade/osservatorio-del-traffico/dati-traffico-medio-giornaliero-annuale): AADT information on ANAS Network. PDFs with AADT and Counting Station List. Annual intervals.
+ * [Italy](https://www.stradeanas.it/it/le-strade/osservatorio-del-traffico/dati-traffico-medio-giornaliero-annuale): AADT information on ANAS Network. PDFs with AADT and Counting Station List. Annual intervals. (Broken. Will be fixed.)
  * [Crotia](https://hrvatske-ceste.hr/hr/stranice/promet-i-sigurnost/dokumenti/14-brojenje-prometa): AADT information in different data types and structures. Annual intervals.
  * [Bosnia and Herzegovina](https://jpcfbih.ba/en/activities/traffic-counting/22): Interactive map is featured.
  * [Belgium (Vlaams Region) (Connection Not Secure)](http://indicatoren.verkeerscentrum.be/vc.indicators.web.gui/indicator/index): Interactive map is featured.
