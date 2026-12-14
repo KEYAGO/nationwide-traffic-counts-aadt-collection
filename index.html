@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Nationwide Traffic Counts — AADT Collection</title>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f7f9;color:#203140;font:15px/1.5 system-ui,sans-serif}header{background:white;padding:18px 24px;border-bottom:1px solid #dce3e8}h1{font-size:clamp(20px,3vw,28px);margin:0 0 4px}p{margin:5px 0 12px}a{color:#086a91}main{max-width:1450px;margin:auto;padding:16px 24px}#map{height: min(68vh,720px);min-height:350px;background:#e6eff5;border:1px solid #ccd9df;border-radius:10px}.legend{display:flex;gap:18px;flex-wrap:wrap;margin:10px 0;font-size:13px}.swatch{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}.controls{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}select{max-width:100%;padding:7px;border:1px solid #ccd9df;border-radius:5px;background:white;font:inherit}.leaflet-popup-content{min-width:210px;font-size:13px}.leaflet-popup-content h2{font-size:17px;margin:0 0 8px}.leaflet-popup-content p{margin:6px 0 12px}.status{font-size:13px;color:#526574}details{margin:15px 0}footer{font-size:12px;color:#526574}#regional a{margin-right:12px;display:inline-block} @media(max-width:600px){main,header{padding:12px}#map{height:65vh}}
+</style></head>
+<body><header><h1>Nationwide Traffic Counts — AADT Collection</h1><div>Explore national road traffic data sources by country.</div><a href="https://github.com/KEYAGO/nationwide-traffic-counts-aadt-collection" target="_blank" rel="noopener noreferrer">GitHub repository</a></header>
+<main><div class="controls"><label>Find a listed country: <select id="country"><option value="">Select a country</option></select></label><span id="status" class="status" role="status">Loading map and source list…</span></div><div class="legend"><span><i class="swatch" style="background:#27876b"></i>Source listed</span><span><i class="swatch" style="background:#dcaa48"></i>Partial or currently unavailable</span><span><i class="swatch" style="background:#ccd4dc"></i>Not yet listed</span></div><div id="map" aria-label="Interactive world map of traffic data sources"></div><details id="regional"><summary>Regional and international resources</summary></details><details id="unmatched" hidden><summary>Other listed sources</summary></details><footer>Source descriptions: repository README. Country boundaries: Natural Earth / World Atlas. Map colors indicate catalogue coverage, not traffic volumes or verified data availability. Boundaries are for reference only.</footer></main>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script><script src="https://cdn.jsdelivr.net/npm/topojson-client@3.1.0/dist/topojson-client.min.js"></script>
+<script>
+const repo='https://raw.githubusercontent.com/KEYAGO/nationwide-traffic-counts-aadt-collection/main/README.md';
+const world='https://cdn.jsdelivr.net/npm/world-atlas@2.0.2/countries-50m.json';
+const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+const alias={crotia:'croatia',turkiye:'turkey',unitedstates:'unitedstatesofamerica',usa:'unitedstatesofamerica',us:'unitedstatesofamerica',uk:'unitedkingdom',bosniaandherz:'bosniaandherzegovina',bosniaandherzegovina:'bosniaandherzegovina',czechia:'czechrepublic',demrepcongo:'democraticrepublicofthecongo',democraticrepublicofcongo:'democraticrepublicofthecongo',dominicanrep:'dominicanrepublic',southkorea:'republicofkorea',northkorea:'democraticpeoplesrepublicofkorea',newcaledonia:'newcaledonia'};
+function key(s){const n=norm(s.replace(/\s*\(.*$/,'').trim());return alias[n]||n;}
+function parse(md){return md.split(/\r?\n/).flatMap(line=>{const m=line.match(/^\s*(?:[-*+]\s+)?\[([^\]]+)\]\((.+)\):\s*(.*)$/);if(!m)return [];try{const u=new URL(m[2]);if(!['http:','https:'].includes(u.protocol))return [];return [{name:m[1],url:u.href,description:m[3],key:key(m[1])}]}catch{return []}});}
+function el(tag,content){const n=document.createElement(tag);if(content!==undefined)n.textContent=content;return n;}
+function entry(parent,r){const a=el('a',r.name);a.href=r.url;a.target='_blank';a.rel='noopener noreferrer';parent.append(a,el('p',r.description));}
+const status=document.getElementById('status');
+async function get(url){const r=await fetch(url,{cache:'no-cache'});if(!r.ok)throw Error('HTTP '+r.status);return r;}
+async function init(){
+ if(!window.L||!window.topojson)throw Error('Map libraries could not be loaded.');
+ const map=L.map('map',{minZoom:1,maxZoom:8,worldCopyJump:false,maxBounds:[[-85,-180],[85,180]],maxBoundsViscosity:.8}).setView([28,5],2);
+ map.attributionControl.addAttribution('Boundaries: Natural Earth / World Atlas');
+ const [md,atlas]=await Promise.all([get(repo).then(r=>r.text()),get(world).then(r=>r.json())]);
+ const records=parse(md);const grouped=new Map();for(const r of records){if(!grouped.has(r.key))grouped.set(r.key,[]);grouped.get(r.key).push(r);}
+ const features=topojson.feature(atlas,atlas.objects.countries);const matched=new Set();const options=[];
+ function rows(f){return grouped.get(key(f.properties.name))||[];}
+ function partial(rs){return rs.length>0&&(rs.some(r=>/currently unavailable|\bvlaams region\b|few stations are currently operational/i.test(r.name+' '+r.description)));}
+ function style(f){const rs=rows(f);return {color:'#ffffff',weight:.8,fillColor:rs.length?(partial(rs)?'#dcaa48':'#27876b'):'#ccd4dc',fillOpacity:.93};}
+ const layer=L.geoJSON(features,{filter:f=>f.properties.name!=='Antarctica',style,onEachFeature(f,l){const rs=rows(f),name=f.properties.name;const tip=el('span',name);l.bindTooltip(tip,{sticky:true});const popup=el('div');popup.append(el('h2',name));if(rs.length){matched.add(key(name));rs.forEach(r=>entry(popup,r));options.push({name,layer:l});}else popup.append(el('p','No source listed yet.'));l.bindPopup(popup,{maxWidth:350});l.on({mouseover:()=>l.setStyle({weight:2,color:'#34576a'}),mouseout:()=>layer.resetStyle(l)});}}).addTo(map);
+ const select=document.getElementById('country');options.sort((a,b)=>a.name.localeCompare(b.name)).forEach((o,i)=>{const opt=el('option',o.name);opt.value=String(i);select.append(opt)});select.addEventListener('change',()=>{if(select.value==='')return;const l=options[Number(select.value)].layer;map.fitBounds(l.getBounds(),{maxZoom:5,padding:[35,35]});l.openPopup();});
+ const regional=document.getElementById('regional'),unmatched=document.getElementById('unmatched');for(const r of records){if(matched.has(r.key))continue;if(/^E-Roads|^Pan-European/i.test(r.name))entry(regional,r);else{unmatched.hidden=false;entry(unmatched,r);}}
+ status.textContent=options.length+' countries listed · README loaded';
+}
+init().catch(e=>{status.textContent='Could not load live map: '+e.message+' Open the repository or retry with an internet connection.';});
+</script></body></html>
