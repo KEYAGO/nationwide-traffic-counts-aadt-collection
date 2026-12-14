@@ -26,3 +26,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Ireland](https://data.gov.ie/en_GB/dataset/traffic-counter-locations): The “Traffic Counter Locations” page is accessible, however, traffic data is currently unavailable.
  * [Sweden](https://bransch.trafikverket.se/tjanster/trafiktjanster/Vagtrafik--och-hastighetsdata/fordonsfloden-och-hastigheter/): Interactive map is featured. Mixed years. No fixed interval.
  * [Norway](https://trafikkdata.atlas.vegvesen.no/): Interactive map is featured. Annual intervals.
+ * [Denmark](https://www.vejdirektoratet.dk/viden-og-data/trafik-og-mobilitet/trafikkens-udvikling-i-tal/trafiktaellinger): Interactive map is featured. Annual intervals.
