@@ -37,3 +37,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Slovakia](https://www.ssc.sk/sk/cinnosti/rozvoj-cestnej-siete/dopravne-inzinierstvo.ssc): AADT information in different data types and structures. .shp is featured. 5-year interval.
  * [Estonia](https://www.transpordiamet.ee/liiklussageduse-statistika): AADT data available as static maps and XLS files. Annual intervals, but not all data formats are available for every year.
  * [Latvia](https://www.transportdata.gov.lv/lv/sup?tab=0&offset=0&limit=10&timeFrame=recent): The interactive map appears to include real-time traffic counts, but few stations are currently operational. The alternative data portal provides traffic data with no fixed reporting interval.
+ * [Austria](https://www.asfinag.at/verkehr-sicherheit/verkehrszaehlung/): XLSX data. Monthly and annual intervals. External tools required for georeferencing.
