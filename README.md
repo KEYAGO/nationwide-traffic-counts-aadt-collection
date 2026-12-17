@@ -42,6 +42,6 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Bulgaria](https://bgtoll.bg/otvoreni-danni): No nationwide AADT data, but traffic counts at road toll control points are available.
  * [Montenegro](https://www.gov.me/uzs/brojaci-saobracaja): AADT data available as XLS files. Annual intervals.
  * [North Macedonia](https://tdps.roads.org.mk/Home/Index): API and reports are available, but access requires a request or registration. Access not attempted.
- * [Greece]: No regularly updated nationwide AADT data found.
- * [Albania]: No regularly updated nationwide AADT data found.
- * [Kosovo]: No regularly updated nationwide AADT data found.
+ * Greece: No regularly updated nationwide AADT data found.
+ * Albania: No regularly updated nationwide AADT data found.
+ * Kosovo: No regularly updated nationwide AADT data found.
