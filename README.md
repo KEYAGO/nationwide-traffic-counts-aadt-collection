@@ -97,3 +97,9 @@ Contributions are welcome. If you know of additional data sources, updated URLs,
 This repository serves as a catalogue of data sources rather than a data hosting platform. Data ownership, licensing, accuracy, and availability remain the responsibility of the respective data providers.
 
 The collection is continuously expanding. The absence of a data source does not necessarily imply that no such data exists.
+
+## License
+
+This repository is licensed under CC0 1.0 Universal.
+Third-party data remain subject to their respective licenses.
+Acknowledgements are appreciated but not required.
