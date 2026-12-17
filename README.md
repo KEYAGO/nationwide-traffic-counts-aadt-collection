@@ -26,7 +26,7 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Bosnia and Herzegovina](https://jpcfbih.ba/en/activities/traffic-counting/22): Interactive map is featured.
  * [Belgium (Vlaams Region)](http://indicatoren.verkeerscentrum.be/vc.indicators.web.gui/indicator/index): Interactive map is featured.
    * [Belgium (Vlaams Region) 2](https://www.verkeerscentrum.be/sites/default/files/2023-05/Jaarrapport%20Verkeersindicatoren%202022.pdf): Traffic indicators in .pdf.
- * [Türkiye](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikveUlasimBilgileri.aspx): AADT information in .pdf. Annual intervals.
+ * [Türkiye](https://www.kgm.gov.tr/Sayfalar/KGM/SiteTr/Trafik/TrafikveUlasimBilgileri.aspx): AADT information in .pdf and as static maps. Annual intervals.
  * [United Kingdom](https://roadtraffic.dft.gov.uk/downloads): AADT information in .csv. An interactive map is available that displays the traffic profile of each count location. Annual intervals.
  * [Germany](https://www.bast.de/DE/Themen/Digitales/HF_1/Massnahmen/verkehrszaehlung/zaehl_node.html): Interactive map is featured. Annual intervals.
  * [Ireland](https://data.gov.ie/en_GB/dataset/traffic-counter-locations): The “Traffic Counter Locations” page is accessible, however, traffic data is currently unavailable.
@@ -47,3 +47,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * Kosovo: No regularly updated nationwide AADT data found.
  * [Romania](https://www.cestrin.ro/index.html): Latest AADT data available for 2022 in PDF format (under "Transparenta" section). Approximately five-year intervals. An interactive map exists but is not linked here as it is not listed on the official website.
  * [Moldova](https://www.andsa.md/): Monthly average daily traffic (MADT) data available through an interactive map (under "Harta Drumurilor" section). Latest data: 2026.
+ * [Luxembourg](https://data.public.lu/fr/datasets/pch-comptage-trafic/): AADT information in different data types and structures. Annual intervals.
