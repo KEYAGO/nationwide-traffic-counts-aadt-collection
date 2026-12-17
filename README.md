@@ -40,3 +40,8 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Austria](https://www.asfinag.at/verkehr-sicherheit/verkehrszaehlung/): XLSX data. Monthly and annual intervals. External tools required for georeferencing.
  * [Czech Republic](https://geoportal.rsd.cz/web/): AADT data are available via the Geoportal's interactive map. Five-year intervals, but only the latest census is available.
  * [Bulgaria](https://bgtoll.bg/otvoreni-danni): No nationwide AADT data, but traffic counts at road toll control points are available.
+ * [Montenegro](https://www.gov.me/uzs/brojaci-saobracaja): AADT data available as XLS files. Annual intervals.
+ * [North Macedonia](https://tdps.roads.org.mk/Home/Index): API and reports are available, but access requires a request or registration. Access not attempted.
+ * [Greece]: No regularly updated nationwide AADT data found.
+ * [Albania]: No regularly updated nationwide AADT data found.
+ * [Kosovo]: No regularly updated nationwide AADT data found.
