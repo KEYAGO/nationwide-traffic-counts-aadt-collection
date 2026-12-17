@@ -48,3 +48,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Romania](https://www.cestrin.ro/index.html): Latest AADT data available for 2022 in PDF format (under "Transparenta" section). Approximately five-year intervals. An interactive map exists but is not linked here as it is not listed on the official website.
  * [Moldova](https://www.andsa.md/): Monthly average daily traffic (MADT) data available through an interactive map (under "Harta Drumurilor" section). Latest data: 2026.
  * [Luxembourg](https://data.public.lu/fr/datasets/pch-comptage-trafic/): AADT information in different data types and structures. Annual intervals.
+ * [Netherlands](https://data.overheid.nl/dataset/84377-inweva-weekdagen-2025): AADT information in different data types and structures. Annual intervals.
