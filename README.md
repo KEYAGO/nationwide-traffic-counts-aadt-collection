@@ -45,4 +45,5 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * Greece: No regularly updated nationwide AADT data found.
  * Albania: No regularly updated nationwide AADT data found.
  * Kosovo: No regularly updated nationwide AADT data found.
- * [Romania](https://www.cestrin.ro/index.html): Latest AADT data available for 2022 in PDF format (under "Transparenta" section). Approximately five-year intervals. An interactive map exists but is not linked here as it is not listed on the official website. 
+ * [Romania](https://www.cestrin.ro/index.html): Latest AADT data available for 2022 in PDF format (under "Transparenta" section). Approximately five-year intervals. An interactive map exists but is not linked here as it is not listed on the official website.
+ * [Moldova](https://www.andsa.md/): Monthly average daily traffic (MADT) data available through an interactive map (under "Harta Drumurilor" section). Latest data: 2026.
