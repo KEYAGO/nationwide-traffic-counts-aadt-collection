@@ -1,7 +1,34 @@
 # Nationwide Traffic Counts AADT Collection
-URL collection of annual average daily traffic (AADT) volumes on national roads of countries. Examples for traffic data portals: https://github.com/graphhopper/open-traffic-collection
+
+A worldwide catalogue of publicly accessible road traffic count data sources, with a primary focus on Annual Average Daily Traffic (AADT) volumes on national road networks.
+
+The project aims to facilitate access to traffic count data for transportation researchers, transport planners, traffic engineers, GIS specialists, and other interested users by bringing together dispersed national and international data sources in a single repository.
+
+The collection primarily focuses on official sources, including national road authorities, government agencies, open data portals, and geoportals.
 
 [🌍 Explore the Interactive AADT World Map](https://keyago.github.io/nationwide-traffic-counts-aadt-collection/)
+
+## Scope
+
+The collection provides information on:
+
+- National and regional road network coverage
+- Available traffic count data and temporal coverage
+- Data formats (PDF, XLS/XLSX, CSV, SHP, API, etc.)
+- Publication and update intervals
+- Interactive maps and geospatial data availability
+- Accessibility and potential access restrictions
+
+Where nationwide AADT data are unavailable, alternative traffic count sources are included whenever possible.
+
+## Data Availability
+
+Countries are classified into four categories on the interactive world map:
+
+- 🟢 Data available
+- 🟡 Partial or restricted data
+- ⚫ No nationwide data found
+- ⚪ Not yet searched
 
 ## United States of America
 
@@ -49,3 +76,21 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Moldova](https://www.andsa.md/): Monthly average daily traffic (MADT) data available through an interactive map (under "Harta Drumurilor" section). Latest data: 2026.
  * [Luxembourg](https://data.public.lu/fr/datasets/pch-comptage-trafic/): AADT information in different data types and structures. Annual intervals.
  * [Netherlands](https://data.overheid.nl/dataset/84377-inweva-weekdagen-2025): AADT information in different data types and structures. Annual intervals.
+ * [Portugal](https://observatorio.amt-autoridade.pt/pesquisa): Interactive map is featured. Annual intervals.
+
+
+
+
+## Related Resources
+
+[GraphHopper Open Traffic Collection](https://github.com/graphhopper/open-traffic-collection): A complementary collection of traffic data portals covering various traffic data types and geographical scales.
+
+## Contributions
+
+Contributions are welcome. If you know of additional data sources, updated URLs, or alternative datasets, please open an issue or submit a pull request.
+
+## Disclaimer
+
+This repository serves as a catalogue of data sources rather than a data hosting platform. Data ownership, licensing, accuracy, and availability remain the responsibility of the respective data providers.
+
+The collection is continuously expanding. The absence of a data source does not necessarily imply that no such data exists.
