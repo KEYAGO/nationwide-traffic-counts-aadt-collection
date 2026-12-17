@@ -8,6 +8,9 @@ The collection primarily focuses on official sources, including national road au
 
 [🌍 Explore the Interactive AADT World Map](https://keyago.github.io/nationwide-traffic-counts-aadt-collection/)
 
+<img width="2110" height="1000" alt="resim" src="https://github.com/user-attachments/assets/2a80e415-4c0c-4626-b7fc-efdd0a6638fc" />
+
+
 ## Scope
 
 The collection provides information on:
