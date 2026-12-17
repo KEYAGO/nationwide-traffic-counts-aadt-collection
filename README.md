@@ -39,4 +39,4 @@ URL collection of annual average daily traffic (AADT) volumes on national roads 
  * [Latvia](https://www.transportdata.gov.lv/lv/sup?tab=0&offset=0&limit=10&timeFrame=recent): The interactive map appears to include real-time traffic counts, but few stations are currently operational. The alternative data portal provides traffic data with no fixed reporting interval.
  * [Austria](https://www.asfinag.at/verkehr-sicherheit/verkehrszaehlung/): XLSX data. Monthly and annual intervals. External tools required for georeferencing.
  * [Czech Republic](https://geoportal.rsd.cz/web/): AADT data are available via the Geoportal's interactive map. Five-year intervals, but only the latest census is available.
- * [Bulgaria](https://bgtoll.bg/otvoreni-danni): asd
+ * [Bulgaria](https://bgtoll.bg/otvoreni-danni): No nationwide AADT data, but traffic counts at road toll control points are available.
